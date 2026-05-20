@@ -4,7 +4,8 @@
 
 End-to-end business analysis project focused on identifying structural growth weaknesses hidden beneath positive SaaS revenue expansion using **SQL, Python, and Power BI**.
 
----
+![SaaS Business Overview](https://github.com/axel-analytics/saas-growth-scalability-analysis/blob/main/Power%20BI-SaaS/SaaS%20Business%20Overview.png?raw=true)
+
 
 # Executive Summary
 
@@ -129,7 +130,8 @@ This revealed one of the project’s most important findings:
 
 Although the company still generated revenue growth, customer expansion quality weakened significantly.
 
----
+![Customer Growth Decline Analysis](Power%20BI-SaaS/Customer%20Growth%20Decline%20Analysis%20(2025).png)
+
 
 ### Acquisition Channel Dependency Analysis
 
@@ -145,6 +147,9 @@ The analysis revealed severe deterioration across nearly all paid acquisition ch
 - Referral channels concentrated an increasing share of customer generation
 
 By late 2025, paid acquisition channels had become nearly irrelevant for scalable growth generation.
+
+![SQL Acquisition Channel Decline](SQL-SaaS/sql_acquisition_channel_decline.png)
+
 
 This created a major structural business risk:
 
